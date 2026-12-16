@@ -20,7 +20,7 @@
             };
             
             if ($routeParams.Id) {
-                firmaResource.get({ Id: firmaId }, function (result) {
+                firmaResource.get({ Id: $routeParams.Id }, function (result) {
                     $scope.firma = result;
                 });
             } else {
