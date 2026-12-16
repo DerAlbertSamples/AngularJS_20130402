@@ -1,8 +1,9 @@
 ﻿
 (function(angular, ns) {
-    var module = angular.module('april', ['ngResource']);
+    var module = angular.module('april', ['ngResource', 'ngRoute']);
 
-    module.config(function($routeProvider) {
+    module.config(function($routeProvider, $locationProvider) {
+        $locationProvider.hashPrefix('');
         $routeProvider
             .when('/home', { templateUrl: 'home.html' })
             .when('/firma', { templateUrl: 'firma.html', controller: 'Firma'})

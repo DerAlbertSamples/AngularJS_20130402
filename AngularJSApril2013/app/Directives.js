@@ -7,7 +7,7 @@
                 restrict: 'A',
                 scope: {},
                 link: function(scope, element, attrs, controller) {
-                    element.addClass('btn');
+                    element.addClass('btn btn-default');
                 }
             };
         }
@@ -28,7 +28,7 @@
                 scope: {},
                 link: function (scope, element, attrs, controller) {
                     element.addClass('btn btn-danger');
-                    element.prepend("<i class='icon icon-remove'></i>&nbsp;");
+                    element.prepend("<i class='glyphicon glyphicon-remove'></i>&nbsp;");
                 }
             };
         }
@@ -41,7 +41,7 @@
                     action: '&',
                     title: '@'
                 },
-                template: "<div class='btn btn-warning btn-mini' ng-click='action()'><i class='icon-remove icon-white'></i></div>"
+                template: "<div class='btn btn-warning btn-xs' ng-click='action()'><i class='glyphicon glyphicon-remove'></i></div>"
             };
         }
 
